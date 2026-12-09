@@ -36,6 +36,8 @@ line between two kinds of content:
     POS stay CAMeL-only**, even in this same lookup call — see that file's
     header comment for the line being drawn.
 
+**System analysis & design:** requirements (traced to the original brief), business rules, user stories with acceptance criteria, architecture and data diagrams, and the backlog are in [docs/system-analysis-and-design.md](docs/system-analysis-and-design.md).
+
 ## Tech stack
 
 | Layer            | Choice                                          | Why |
